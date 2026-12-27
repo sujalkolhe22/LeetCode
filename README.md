@@ -70,7 +70,7 @@ LeetCode/
 
 - [LeetCode Website](https://leetcode.com/)
 - [LeetCode Problemset](https://leetcode.com/problemset/)
-- **My LeetCode Profile:** [Visit Profile]([YOUR_LEETCODE_PROFILE_LINK](https://leetcode.com/u/Sujal_Kolhe/))
+- **My LeetCode Profile:** [Visit Profile]((https://leetcode.com/u/Sujal_Kolhe/))
 
 ---
 
